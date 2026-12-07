@@ -5,5 +5,6 @@
 
   <Target Name="ValidateNugetProperties" Condition="$(IsPackable)" BeforeTargets="Compile">
     <Error Condition="$(PackageDescription) == '' or $(PackageDescription) == 'Package Description'" Text="The Nuget PackageDescription property needs to be set for the project. Currently : '$(PackageDescription)'" />
+    <Error Condition="$(PackageReleaseNotes) == ''" Text="The Nuget PackageReleaseNotes property needs to be set for the project. Currently : '$(PackageReleaseNotes)'" />
   </Target>
 </Project>
