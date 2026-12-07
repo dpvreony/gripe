@@ -26,6 +26,7 @@
 
   <ItemGroup>
     <None Include="$(ProjectDir)..\..\LICENSE" Pack="true" PackagePath="LICENSE" />
+    <None Include="$(GeneratedReleaseNotesPath)" Pack="true" PackagePath="RELEASE_NOTES.md" Condition="'$(GeneratedReleaseNotesPath)' != '' and Exists($(GeneratedReleaseNotesPath))" />
   </ItemGroup>
 
   <ItemGroup>
