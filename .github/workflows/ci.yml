@@ -21,10 +21,11 @@ jobs:
       pull-requests: write
       packages: read
       security-events: write
-    uses: dpvreony/github-action-workflows/.github/workflows/dotnet-ci.yml@2.2.0
+    uses: dpvreony/github-action-workflows/.github/workflows/dotnet-ci.yml@2.3.0
     with:
       primary-build-mode: "linux-only"
       solutionName: "Gripe"
       useSlnx: true
+      package_lock: disabled
     secrets:
       NUGET_API_KEY: ${{ secrets.NUGET_API_KEY }}
