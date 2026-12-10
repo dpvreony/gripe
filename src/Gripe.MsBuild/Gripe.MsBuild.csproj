@@ -28,7 +28,7 @@
     <PackageReference Include="Microsoft.Build.Framework" Version="18.9.6" PrivateAssets="All" ExcludeAssets="Runtime" />
     <PackageReference Include="Microsoft.Build.Utilities.Core" Version="18.9.6" PrivateAssets="All" ExcludeAssets="Runtime" />
     <PackageReference Include="Microsoft.Build" Version="18.9.6" PrivateAssets="All" ExcludeAssets="Runtime" />
-    <PackageReference Include="System.Text.Json" Version="10.0.16" />
+    <PackageReference Include="System.Text.Json" Version="11.0.1" />
     <PackageReference Include="TestableIO.System.IO.Abstractions" Version="23.1.1" />
     <PackageReference Include="TestableIO.System.IO.Abstractions.Wrappers" Version="23.1.1" />
   </ItemGroup>
