@@ -13,7 +13,7 @@
 
   <ItemGroup>
     <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="10.0.15" />
-    <PackageReference Include="Microsoft.AspNetCore.Mvc.Core" Version="2.3.14" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Core" Version="2.3.15" />
     <PackageReference Include="Microsoft.AspNetCore.WebUtilities" Version="10.0.15" />
     <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.15" />
     <PackageReference Include="Microsoft.Extensions.FileProviders.Abstractions" Version="10.0.15" />
