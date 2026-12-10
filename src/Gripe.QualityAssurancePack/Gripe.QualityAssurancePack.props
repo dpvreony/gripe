@@ -1,8 +1,5 @@
 ﻿<Project>
   <PropertyGroup>
-    <GeneratedReleaseNotesPath Condition="'$(GeneratedReleaseNotesPath)' == ''">$(ProjectDir)../../artifacts/releasenotes/releasenotes.md</GeneratedReleaseNotesPath>
-    <PackageReleaseNotes Condition="'$(GeneratedReleaseNotesPath)' != '' and Exists($(GeneratedReleaseNotesPath))">$([System.IO.File]::ReadAllText("$(GeneratedReleaseNotesPath)"))</PackageReleaseNotes>
-    <PackageReleaseNotes Condition="'$(PackageReleaseNotes)' == ''">$(CHANGE_COMMIT_LOG)</PackageReleaseNotes>
     <PackageReadmeFile>readme.md</PackageReadmeFile>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <CodeAnalysisRuleSet>$(MSBuildThisFileDirectory)analyzers.ruleset</CodeAnalysisRuleSet>
