@@ -407,6 +407,11 @@
         "resolved": "10.0.8",
         "contentHash": "/ldVgSfImIBp6fLWS7sLH0BnmtFj0ZwGlZo4Xx2q0K3ZhJNDbW45kj2f6zPoC+L+BTINuHdMzTsopuwmkbgcNA=="
       },
+      "System.Text.Encodings.Web": {
+        "type": "Transitive",
+        "resolved": "10.0.16",
+        "contentHash": "PgJZu3Gxl8eZu89G3dNHMWe5oxMxyj4k+K+tv4pTLj4CWVaKQS0xbv4aBgm0Z5TdHf1u6Ma/IGCWkdXrWWfbEQ=="
+      },
       "TestableIO.System.IO.Abstractions.Wrappers": {
         "type": "Transitive",
         "resolved": "23.0.1",
@@ -450,7 +455,8 @@
       "gripe.analyzer": {
         "type": "Project",
         "dependencies": {
-          "Microsoft.CodeAnalysis.CSharp": "[5.12.0, )"
+          "Microsoft.CodeAnalysis.CSharp": "[5.12.0, )",
+          "System.Text.Encodings.Web": "[10.0.16, )"
         }
       }
     }
