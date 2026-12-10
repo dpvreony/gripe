@@ -2,6 +2,9 @@
   <PropertyGroup>
     <RepositoryUrl>https://github.com/$(GITHUB_REPOSITORY)</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
+    <GeneratedReleaseNotesPath Condition="'$(GeneratedReleaseNotesPath)' == ''">$(GITHUB_WORKSPACE)/artifacts/releasenotes/releasenotes.md</GeneratedReleaseNotesPath>
+    <PackageReleaseNotes Condition="'$(GeneratedReleaseNotesPath)' != '' and Exists($(GeneratedReleaseNotesPath))">$([System.IO.File]::ReadAllText("$(GeneratedReleaseNotesPath)"))</PackageReleaseNotes>
+    <PackageReleaseNotes Condition="'$(PackageReleaseNotes)' == ''">$(CHANGE_COMMIT_LOG)</PackageReleaseNotes>
   </PropertyGroup>
 
   <!-- Net Analyzers config taken from : https://docs.microsoft.com/en-gb/visualstudio/code-quality/migrate-from-fxcop-analyzers-to-net-analyzers?view=vs-2019 -->
