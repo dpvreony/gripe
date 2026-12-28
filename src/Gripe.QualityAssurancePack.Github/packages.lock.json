@@ -83,8 +83,8 @@
       },
       "Roslynator.Analyzers": {
         "type": "Transitive",
-        "resolved": "5.0.1",
-        "contentHash": "sCZ0Di4B937wKa9pwKbdsE6Njr8A/FdCLw28+yDKyMaDZ/f8JWxcFn6NOCukzKhCG/eA6M2DbXlKkrPi0g0lIA=="
+        "resolved": "5.1.1",
+        "contentHash": "lFppVWAiTJexpalVIBajH9A1zltVqcmke3cugu59PEGO0DMr4VrfOzW0ZlUs8a8hsFojbgUQF/aqltTzMjnewA=="
       },
       "SecurityCodeScan.VS2019": {
         "type": "Transitive",
@@ -146,7 +146,7 @@
           "Microsoft.Sbom.Targets": "[4.1.13, )",
           "Microsoft.SourceLink.GitHub": "[11.0.101, )",
           "Microsoft.VisualStudio.Threading.Analyzers": "[18.13.4, )",
-          "Roslynator.Analyzers": "[5.0.1, )",
+          "Roslynator.Analyzers": "[5.1.1, )",
           "SecurityCodeScan.VS2019": "[5.6.7, )",
           "SonarAnalyzer.CSharp": "[10.38.0.16364, )",
           "StyleCop.Analyzers": "[1.3.180, )"
