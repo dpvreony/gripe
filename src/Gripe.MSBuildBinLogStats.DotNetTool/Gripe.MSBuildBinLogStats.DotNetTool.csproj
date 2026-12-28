@@ -12,7 +12,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="MSBuild.StructuredLogger" Version="2.3.269" />
+    <PackageReference Include="MSBuild.StructuredLogger" Version="2.3.285" />
     <PackageReference Include="Whipstaff.CommandLine" Version="9.3.13" />
   </ItemGroup>
 
